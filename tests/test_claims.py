@@ -53,6 +53,14 @@ def test_gitterform_tabelle(tab):
         "29.665 Geraden-Kandidaten", "300.000 Knoten")
 
 
+def test_gitterform_budget_der_festen_reihenfolge(tab):
+    """README: bis Ordnung 7 rechnet die feste Reihenfolge mit 10.000.000 Knoten, Ordnung 8 mit 300.000; gesetzt werden bis 7 höchstens 374 bzw. 9.000 Geraden."""
+    assert tab["budgets"]["gitter_klein"] == 10_000_000 and tab["budgets"]["gitter8"] == 300_000
+    for diagonale, hoechstens in ((True, 374), (False, 9000)):
+        zeilen = [zeile(tab["gitter"], n=n, diagonale_fest=diagonale) for n in range(2, 8)]
+        assert max(z["knoten"] for z in zeilen) == hoechstens and all(z["budget"] == 10_000_000 for z in zeilen)
+
+
 def test_ordnung_8_ohne_gruppe_weitere_versuche(tab):
     zw = [z for z in tab["zweige"] if z["n"] == 8]
     assert len(zw) == 4 and all(z["status"] == "budget" and z["budget"] == 100_000 for z in zw)

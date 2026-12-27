@@ -487,8 +487,7 @@ def sechs_vollsuche():
 QUELLE_10 = ("Lam, Thiel und Swiercz (1989), nachgerechnet; Bright u. a. (AAAI 2021, arXiv:2012.04715) liefern "
              "nachprüfbare SAT-Zertifikate für die Suchen und schreiben selbst, dass das **kein vollständig formaler Beweis** "
              "ist.")
-QUELLE_12 = ("**Niemand weiß es** (offen laut Rosas Tagungsskript von 2014; auch spätere Suchtreffer bis 2025 nennen sie "
-             "offen).")
+QUELLE_12 = "**Niemand weiß es** (offen laut Rosas Tagungsskript von 2014)."
 
 
 def verdict_falle(n, sechs=None):

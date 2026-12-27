@@ -399,7 +399,7 @@ und $\gcd(v, n+1) = 1$ hat genau eine Verschiebung die Elementsumme 0; sie bleib
 hergeleitet). Also darf man $D$ als Vereinigung ganzer Bahnen suchen.
 
 **Bahn der 1:** Mit $D$ ist auch $uD$ ($\gcd(u,v) = 1$) eine solche Menge, weil $u$ mit $p$ vertauscht. Enthält $D$ eine
-Einheit $s$, so enthält $s^{-1}D$ die 1 und damit ihre ganze Bahn.
+Einheit $e$, so enthält $e^{-1}D$ die 1 und damit ihre ganze Bahn.
 
 **Singer:** In $GF(q^3)$ mit primitivem Element $x$ bilden die $i < q^2+q+1$ mit $x^i + x^{iq} + x^{iq^2} = 0$ eine
 Differenzmenge.
